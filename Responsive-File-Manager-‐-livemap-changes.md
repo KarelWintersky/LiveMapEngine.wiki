@@ -50,3 +50,7 @@ $thumbs_base_path = "../../storage/{$lme_map}/thumbs/";
 if ($aviary_active) {
 ```
 Этот блок убираем, сервис умер давным давно.
+
+
+--- 
+Альтернатива: https://github.com/Studio-42/elFinder 
