@@ -30,12 +30,11 @@ $thumbs_base_path = "../../storage/{$lme_map}/thumbs/";
 # `dialog.php`
 
 ```php
+    // вместо 
     if (!is_dir($thumbs_path . $subdir)) {
         create_folder(false, $thumbs_path . $subdir);
     }
-    // после добавляем:
-
-    if (!is_dir($current_path . $subdir)) {
-        create_folder(false, $current_path . $subdir);
-    }
+    // пишем
+    create_folder($current_path . $subdir, $thumbs_path . $subdir);
 ```
+Да, это совершенный говнокод, но альтернативы у нас, а переписывать всё - невозможно.
