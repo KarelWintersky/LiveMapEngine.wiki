@@ -38,3 +38,10 @@ $thumbs_base_path = "../../storage/{$lme_map}/thumbs/";
     create_folder($current_path . $subdir, $thumbs_path . $subdir);
 ```
 Да, это совершенный говнокод, но альтернативы у нас, а переписывать всё - невозможно.
+
+```php
+        <?php
+        // ~173 строчка. Можно убрать вот это всё, заменить на спрайт EN и хрен с ними с языками. 
+        $sprite_lang_file = 'img/spritemap_' . $lang . '.png';
+        $sprite_lang_file2 = 'img/spritemap@2x_' . $lang . '.png';
+```
