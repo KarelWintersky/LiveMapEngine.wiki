@@ -84,3 +84,10 @@ https://github.com/trippo/ResponsiveFilemanager/issues/362
 смотри: https://php.watch/versions/8.0/gdimage
 
 >  GD functions return and accept \GdImage objects instead of resource
+
+Меняем на 
+```
+if (!($this->imageResized instanceof GdImage)) {
+            throw new Exception('saveImage: This is not a resource.');
+        }
+```
