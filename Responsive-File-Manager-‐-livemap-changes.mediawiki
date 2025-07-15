@@ -54,3 +54,20 @@ if ($aviary_active) {
 
 --- 
 Альтернатива: https://github.com/Studio-42/elFinder 
+
+# include/utils.php
+
+```
+// вместо 
+// $memory_limit = abs(intval(str_replace('M', '', ini_get('memory_limit')) * 1024 * 1024));
+// пишем
+
+        $memory_limit = ini_get('memory_limit');
+        $memory_limit_unit = strtoupper(substr($memory_limit, -1));
+        $memory_limit = abs(match ($memory_limit_unit) {
+            'G' => (int)$memory_limit * 1024 ** 3,
+            'M' => (int)$memory_limit * 1024 ** 2,
+            'K' => (int)$memory_limit * 1024,
+            default => (int)$memory_limit,
+        });
+```
