@@ -45,3 +45,8 @@ $thumbs_base_path = "../../storage/{$lme_map}/thumbs/";
         $sprite_lang_file = 'img/spritemap_' . $lang . '.png';
         $sprite_lang_file2 = 'img/spritemap@2x_' . $lang . '.png';
 ```
+
+```php
+if ($aviary_active) {
+```
+Этот блок убираем, сервис умер давным давно.
