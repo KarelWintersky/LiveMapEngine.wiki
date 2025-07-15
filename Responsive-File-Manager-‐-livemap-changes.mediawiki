@@ -91,3 +91,10 @@ if (!($this->imageResized instanceof GdImage)) {
             throw new Exception('saveImage: This is not a resource.');
         }
 ```
+
+# lang/ru.php
+Должно быть:
+```
+define('lang_New_Folder','');
+```
+чтобы имя папки было пустое в промпте
