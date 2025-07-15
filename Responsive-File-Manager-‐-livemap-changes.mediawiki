@@ -80,5 +80,5 @@ https://github.com/trippo/ResponsiveFilemanager/issues/362
 # php_image_magician.php
 
 В методе saveImage() надо закомментировать проверку `if (!is_resource($this->imageResized))` 
+Иначе в PHP8+ генерится исключение (изображение не является ресурсом, GDImage - это объект, а не ресурс)
 
-Иначе, при `$transliteration = false` в конфиге превью не генерится
