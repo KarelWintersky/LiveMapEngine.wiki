@@ -76,3 +76,9 @@ if ($aviary_active) {
 https://github.com/trippo/ResponsiveFilemanager/issues/362
 
 Да, я решал её еще в 2017 году! Именно для Livemap
+
+# php_image_magician.php
+
+В методе saveImage() надо закомментировать проверку `if (!is_resource($this->imageResized))` 
+
+Иначе, при `$transliteration = false` в конфиге превью не генерится
