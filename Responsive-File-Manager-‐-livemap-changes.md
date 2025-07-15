@@ -26,3 +26,16 @@ $current_path = "../../storage/{$lme_map}/images/";
 // relative path from filemanager folder to thumbs folder (with final /)
 $thumbs_base_path = "../../storage/{$lme_map}/thumbs/";
 ```
+
+# `dialog.php`
+
+```php
+    if (!is_dir($thumbs_path . $subdir)) {
+        create_folder(false, $thumbs_path . $subdir);
+    }
+    // после добавляем:
+
+    if (!is_dir($current_path . $subdir)) {
+        create_folder(false, $current_path . $subdir);
+    }
+```
