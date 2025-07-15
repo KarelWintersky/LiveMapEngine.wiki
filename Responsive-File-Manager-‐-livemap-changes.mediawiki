@@ -71,3 +71,8 @@ if ($aviary_active) {
             default => (int)$memory_limit,
         });
 ```
+
+Но на самом деле `image_check_memory_usage()` сломана и решается иначе:
+https://github.com/trippo/ResponsiveFilemanager/issues/362
+
+Да, я решал её еще в 2017 году! Именно для Livemap
